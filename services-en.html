@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Tournista Travel</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-theme="light">
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index-en.html">
+                <img src="logo.png" alt="Tournista Logo">
+            </a>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index-en.html">Home</a></li>
+            <li><a href="services-en.html" class="active">Services</a></li>
+            <li><a href="tours-en.html">Tours</a></li>
+            <li><a href="transfers-en.html">Transfers</a></li>
+            <li><a href="about-en.html">About Us</a></li>
+            <li><a href="faq-en.html">FAQ</a></li>
+            <li><a href="contact-en.html">Contact</a></li>
+            
+            <li class="mobile-lang">
+                <a href="services.html">العربية</a> | <a href="services-de.html">Deutsch</a>
+            </li>
+        </ul>
+
+        <div class="nav-controls">
+            <a href="services.html" class="lang-switch" title="Arabic">AR</a>
+            <a href="services-de.html" class="lang-switch" title="Deutsch">DE</a>
+            
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" style="height: 60vh;">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="hero-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-on-scroll">Our Premium Services</h1>
+            <p class="hero-subtitle animate-on-scroll">We offer a complete range of tourism services for an unforgettable experience in Egypt.</p>
+        </div>
+    </header>
+
+    <section class="section container">
+        <div class="grid-container">
+            
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-plane-arrival card-icon"></i>
+                    <h3>Airport Transfers</h3>
+                    <p>Comfortable transfer service to and from all Egyptian airports (Hurghada, Luxor, Cairo) in modern vehicles.</p>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button class="btn btn-secondary" onclick="openServiceModal('Airport Transfers', 'Meet & Assist inside the airport with a name sign, luggage assistance, and safe drop-off to your hotel. Available 24/7.')">Details</button>
+                        <a href="contact-en.html?service=Airport Transfer" class="btn">Book Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-map-marked-alt card-icon"></i>
+                    <h3>Private Guided Tours</h3>
+                    <p>We organize private tours to historical sites in Luxor, Aswan, and Cairo with professional guides.</p>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button class="btn btn-secondary" onclick="openServiceModal('Private Guided Tours', 'Tailor-made tours for you and your family. Includes transfers, entry tickets (optional), and a fluent guide in your language.')">Details</button>
+                        <a href="contact-en.html?service=Private Tours" class="btn">Book Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-shuttle-van card-icon"></i>
+                    <h3>Car Rental with Driver</h3>
+                    <p>Modern vehicles (Sedan, Van, Bus) with professional drivers for daily commutes and long trips.</p>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button class="btn btn-secondary" onclick="openServiceModal('Car Rental', 'Trained drivers familiar with all routes. Clean and fully air-conditioned vehicles. Daily or per-trip booking available.')">Details</button>
+                        <a href="contact-en.html?service=Car Rental" class="btn">Book Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-water card-icon"></i>
+                    <h3>Nile & Sea Trips</h3>
+                    <p>Enjoy Felucca rides on the Nile, or diving and snorkeling trips in the Red Sea.</p>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button class="btn btn-secondary" onclick="openServiceModal('Nile & Sea Trips', 'Sea trips include lunch, drinks, and diving equipment. Felucca rides offer a peaceful sunset tour.')">Details</button>
+                        <a href="contact-en.html?service=Sea Trips" class="btn">Book Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-ticket-alt card-icon"></i>
+                    <h3>Domestic Flights</h3>
+                    <p>We assist in booking domestic flight tickets between tourist cities at the best available rates.</p>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button class="btn btn-secondary" onclick="openServiceModal('Domestic Flights', 'Multiple options for timings and prices on local airlines. Fast and reliable service.')">Details</button>
+                        <a href="contact-en.html?service=Flight Booking" class="btn">Book Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-hotel card-icon"></i>
+                    <h3>Hotel Reservations</h3>
+                    <p>Recommendations and bookings for the best hotels and resorts fitting your budget and needs.</p>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button class="btn btn-secondary" onclick="openServiceModal('Hotel Reservations', 'We deal with top hotels in Hurghada and Luxor. Ensuring a comfortable stay with great views.')">Details</button>
+                        <a href="contact-en.html?service=Hotel Booking" class="btn">Book Service</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="modal-overlay" id="global-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeGlobalModal()">&times;</span>
+            <h2 id="modal-title" style="color: var(--primary-color); margin-bottom: 15px;"></h2>
+            <p id="modal-body" style="line-height: 1.8;"></p>
+            <div style="margin-top: 20px; text-align: center;">
+                <a href="contact-en.html" class="btn">Contact to Book</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Tournista Travel</h3>
+                    <p style="color: #aaa;">Your trusted partner for exploring the wonders of Egypt. We provide private tours and transfers with the highest quality standards.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1CAib9DV64/" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/tournista_travel?igsh=MXBmNHl4Y3BjaHd3dg==" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/201023106899" target="_blank" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="about-en.html">About Us</a></li>
+                        <li><a href="services-en.html">Services</a></li>
+                        <li><a href="tours-en.html">Tours</a></li>
+                        <li><a href="transfers-en.html">Transfers</a></li>
+                        <li><a href="faq-en.html">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> Luxor, Egypt</li>
+                        <li><i class="fas fa-phone"></i> +20 102 310 6899</li>
+                        <li><i class="fas fa-envelope"></i> info@tournistatravel.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 All Rights Reserved to Tournista Travel.</p>
+                <p>Designed & Developed by <a href="https://aaahub.online" target="_blank">AAA Hub</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا | تورنيستا ترافيل</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-theme="light">
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="logo.png" alt="Tournista Logo">
+            </a>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="services.html">خدماتنا</a></li>
+            <li><a href="tours.html">الجولات</a></li>
+            <li><a href="transfers.html">المواصلات</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="faq.html">الأسئلة الشائعة</a></li>
+            <li><a href="contact.html" class="active">تواصل معنا</a></li>
+            
+            <li class="mobile-lang">
+                <a href="contact-en.html">English</a> | <a href="contact-de.html">Deutsch</a>
+            </li>
+        </ul>
+
+        <div class="nav-controls">
+            <a href="contact-en.html" class="lang-switch" title="English">EN</a>
+            <a href="contact-de.html" class="lang-switch" title="Deutsch">DE</a>
+            
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" style="height: 40vh;">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="hero-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-on-scroll">تواصل معنا</h1>
+            <p class="hero-subtitle animate-on-scroll">نحن هنا للإجابة على استفساراتكم وتنظيم رحلتكم القادمة.</p>
+        </div>
+    </header>
+
+    <section class="section container">
+        <div class="grid-container" style="grid-template-columns: 1fr 1.5fr; gap: 40px; align-items: start;">
+            
+            <div class="animate-on-scroll">
+                <h2 style="color: var(--primary-color); margin-bottom: 20px;">بيانات الاتصال</h2>
+                <p style="margin-bottom: 30px;">فريقنا متاح دائماً لمساعدتك في تخطيط رحلتك المثالية.</p>
+                
+                <div style="margin-bottom: 20px; display: flex; align-items: center; gap: 15px;">
+                    <i class="fas fa-phone-alt" style="color: var(--accent-color); font-size: 1.5rem;"></i>
+                    <div>
+                        <h4 style="margin: 0;">رقم الهاتف / واتساب</h4>
+                        <p style="margin: 0; direction: ltr;">01023106899</p>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 20px; display: flex; align-items: center; gap: 15px;">
+                    <i class="fas fa-envelope" style="color: var(--accent-color); font-size: 1.5rem;"></i>
+                    <div>
+                        <h4 style="margin: 0;">البريد الإلكتروني</h4>
+                        <p style="margin: 0;">info@tournistatravel.com</p>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 30px; display: flex; align-items: center; gap: 15px;">
+                    <i class="fas fa-map-marker-alt" style="color: var(--accent-color); font-size: 1.5rem;"></i>
+                    <div>
+                        <h4 style="margin: 0;">الموقع</h4>
+                        <p style="margin: 0;">الأقصر، جمهورية مصر العربية</p>
+                    </div>
+                </div>
+
+                <h3>تابعنا على</h3>
+                <div class="social-icons" style="justify-content: start; margin-bottom: 30px;">
+                    <a href="https://www.facebook.com/share/1CAib9DV64/" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/tournista_travel?igsh=MXBmNHl4Y3BjaHd3dg==" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+                
+                <div style="text-align: center; background: var(--card-bg); padding: 30px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <img src="logo.png" alt="Tournista Logo" style="max-width: 180px; height: auto; margin-bottom: 10px;">
+                    <p style="font-weight: bold; color: var(--primary-color);">تورنيستا ترافيل</p>
+                </div>
+            </div>
+
+            <div class="form-container animate-on-scroll">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="form-name">الاسم بالكامل</label>
+                        <input type="text" id="form-name" class="form-control" placeholder="أدخل اسمك" required>
+                    </div>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label for="form-age">السن</label>
+                            <input type="number" id="form-age" class="form-control" placeholder="عمرك" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-service">الخدمة المطلوبة</label>
+                            <select id="form-service" class="form-control">
+                                <option value="استفسار عام">استفسار عام</option>
+                                <option value="جولة سياحية">جولة سياحية</option>
+                                <option value="انتقالات سيارة">انتقالات (سيارة خاصة)</option>
+                                <option value="حجز بالون">بالون طائر</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="form-details">تفاصيل إضافية</label>
+                        <textarea id="form-details" class="form-control" placeholder="اكتب لنا أي تفاصيل أو طلبات خاصة هنا..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%;">إرسال عبر واتساب <i class="fab fa-whatsapp"></i></button>
+                    <p style="font-size: 0.8rem; margin-top: 15px; text-align: center; color: #777;">سيتم فتح تطبيق واتساب لتأكيد بيانات الحجز.</p>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="animate-on-scroll">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115041.53127885747!2d32.57070119280145!3d25.68724308527376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x144915cf68159f81%3A0x6b779a5405a2df2!2sLuxor%2C%20Luxor%20City%2C%20Luxor%20Governorate!5e0!3m2!1sen!2seg!4v1708000000000!5m2!1sen!2seg" 
+            width="100%" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>تورنيستا ترافيل</h3>
+                    <p style="color: #aaa;">شريكك الموثوق لاستكشاف روائع مصر بأعلى معايير الجودة والراحة.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="services.html">خدماتنا</a></li>
+                        <li><a href="tours.html">الجولات السياحية</a></li>
+                        <li><a href="transfers.html">أسطول السيارات</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>تواصل معنا</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone"></i> 01023106899</li>
+                        <li><i class="fas fa-envelope"></i> info@tournistatravel.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2026 جميع الحقوق محفوظة لـ تورنيستا ترافيل.</p>
+                <p>تصميم وتطوير <a href="https://aaahub.online" target="_blank">AAA Hub</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأسئلة الشائعة | تورنيستا ترافيل</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-theme="light">
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="logo.png" alt="Tournista Logo">
+            </a>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="services.html">خدماتنا</a></li>
+            <li><a href="tours.html">الجولات</a></li>
+            <li><a href="transfers.html">المواصلات</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="faq.html" class="active">الأسئلة الشائعة</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+            
+            <li class="mobile-lang">
+                <a href="faq-en.html">English</a> | <a href="faq-de.html">Deutsch</a>
+            </li>
+        </ul>
+
+        <div class="nav-controls">
+            <a href="faq-en.html" class="lang-switch" title="English">EN</a>
+            <a href="faq-de.html" class="lang-switch" title="Deutsch">DE</a>
+            
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" style="height: 40vh;">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="hero-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-on-scroll">الأسئلة الشائعة</h1>
+            <p class="hero-subtitle animate-on-scroll">كل ما تحتاج معرفته عن خدماتنا ورحلاتنا في مكان واحد.</p>
+        </div>
+    </header>
+
+    <section class="section container">
+        <div style="max-width: 900px; margin: 0 auto;">
+            
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>كيف يمكنني حجز رحلة مع تورنيستا ترافيل؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>يمكنك الحجز بسهولة عبر الضغط على زر "احجز الآن" في الموقع، وسيتم تحويلك مباشرة لمحادثتنا على الواتساب، أو عبر ملء استمارة التواصل في صفحة "تواصل معنا".</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>هل الأسعار تشمل تذاكر دخول المعابد؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>نوفر خيارين؛ رحلات شاملة التذاكر ورحلات غير شاملة لتعطيك حرية الاختيار. يمكنك توضيح رغبتك عند الحجز.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>هل تتوفر كراسي للأطفال في السيارات؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>نعم، نوفر مقاعد للأطفال عند الطلب المسبق لضمان سلامة وراحة أطفالكم خلال الرحلة.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>ما هي لغات المرشدين المتوفرة؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>لدينا مرشدون يتحدثون العربية، الإنجليزية، الألمانية، الإيطالية، والفرنسية بطلاقة.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>هل الخدمات متاحة في جميع مدن مصر؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>نحن نتمركز بشكل أساسي في الأقصر، أسوان، والغردقة، ولكننا ننظم رحلات وانتقالات إلى القاهرة وجميع محافظات مصر.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>كيف أجد السائق عند وصولي للمطار؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>سيكون السائق بانتظارك خارج بوابة الخروج حاملاً لافتة مكتوب عليها اسمك وشعار الشركة.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>هل يمكنني تعديل موعد الرحلة بعد الحجز؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>نعم، يمكنك التعديل قبل موعد الرحلة بـ 24 ساعة على الأقل بدون أي رسوم إضافية، حسب التوفر.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>ما هي أنواع السيارات المتوفرة في أسطولكم؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>نوفر سيارات سيدان حديثة، سيارات فان عائلية (H1)، وميني باصات سياحية مكيفة (Coaster).</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>هل رحلاتكم خاصة أم مشتركة مع آخرين؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>نحن متخصصون في "الجولات الخاصة" (Private Tours) لضمان أقصى درجات الخصوصية والراحة لعملائنا.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>هل السائقون يتحدثون لغات أجنبية؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>نعم، جميع سائقينا لديهم معرفة جيدة باللغة الإنجليزية وقدرة على التواصل بوضوح مع السياح.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>هل يمكنني الدفع بالدولار أو اليورو؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>نعم، نقبل الدفع بالجنيه المصري، الدولار الأمريكي، واليورو وفقاً لسعر الصرف الرسمي.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>هل تنظمون رحلات "البالون الطائر" في الأقصر؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>بالتأكيد، نحن وكلاء معتمدون لأفضل شركات البالون في الأقصر وننظم الرحلة شاملة التوصيل.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>ماذا أفعل في حالة ضياع أحد متعلقاتي في السيارة؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>تواصل معنا فوراً عبر الواتساب. نقوم بفحص السيارة بعد كل رحلة، وإذا تم العثور عليها سنقوم بإيصالها إليك فوراً.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>هل يوجد واي فاي (Wi-Fi) داخل السيارات؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>تتوفر خدمة الواي فاي في معظم سياراتنا للرحلات الطويلة، يرجى طلب ذلك عند الحجز.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>هل تشمل الرحلات وجبات غداء؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>في رحلات اليوم الكامل، عادة ما يكون الغداء مشمولاً في مطاعم سياحية عالية الجودة.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>هل توفرون انتقالات من الغردقة للأقصر؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>نعم، نوفر خدمة التوصيل الخاص بين الغردقة والأقصر بسيارات مريحة وسائقين محترفين.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>ما هي سياسة الإلغاء لديكم؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>يمكنك إلغاء الحجز مجاناً قبل الموعد بـ 48 ساعة. في حالة الإلغاء المتأخر قد يتم تطبيق رسوم بسيطة.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>هل يمكنني تصميم برنامج رحلة خاص بي؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>نحن نرحب جداً بذلك! أخبرنا بالأماكن التي تريد زيارتها وسنقوم بتصميم الجدول المثالي لك.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>هل السيارات مكيفة؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>نعم، جميع أسطولنا يتكون من سيارات حديثة مكيفة بالكامل لضمان راحتك في جو مصر الحار.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question">
+                    <span>لماذا أحجز مع تورنيستا ترافيل وليس أي مكتب آخر؟</span>
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>لأننا نجمع بين الخبرة الطويلة، الأسعار التنافسية، والالتزام الصارم بالمواعيد، بالإضافة لكوننا نهتم بكل عميل كأنه العميل الوحيد لدينا.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>تورنيستا ترافيل</h3>
+                    <p style="color: #aaa;">شريكك الموثوق لاستكشاف روائع مصر. نقدم خدمات نقل سياحي ورحلات خاصة بأعلى معايير الجودة.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1CAib9DV64/" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/tournista_travel?igsh=MXBmNHl4Y3BjaHd3dg==" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/201023106899" target="_blank" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="services.html">خدماتنا</a></li>
+                        <li><a href="tours.html">الجولات السياحية</a></li>
+                        <li><a href="transfers.html">أسطول السيارات</a></li>
+                        <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>تواصل معنا</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> الأقصر، مصر</li>
+                        <li><i class="fas fa-phone"></i> 01023106899</li>
+                        <li><i class="fas fa-envelope"></i> info@tournistatravel.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 جميع الحقوق محفوظة لـ تورنيستا ترافيل.</p>
+                <p>تصميم وتطوير <a href="https://aaahub.online" target="_blank">AAA Hub</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // FAQ Accordion Toggle
+        document.querySelectorAll('.faq-question').forEach(item => {
+            item.addEventListener('click', () => {
+                const parent = item.parentElement;
+                parent.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>

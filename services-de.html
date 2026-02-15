@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dienstleistungen | Tournista Travel</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-theme="light">
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index-de.html">
+                <img src="logo.png" alt="Tournista Logo">
+            </a>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index-de.html">Startseite</a></li>
+            <li><a href="services-de.html" class="active">Dienstleistungen</a></li>
+            <li><a href="tours-de.html">Touren</a></li>
+            <li><a href="transfers-de.html">Transfers</a></li>
+            <li><a href="about-de.html">Über Uns</a></li>
+            <li><a href="faq-de.html">FAQ</a></li>
+            <li><a href="contact-de.html">Kontakt</a></li>
+            
+            <li class="mobile-lang">
+                <a href="services.html">العربية</a> | <a href="services-en.html">English</a>
+            </li>
+        </ul>
+
+        <div class="nav-controls">
+            <a href="services.html" class="lang-switch" title="Arabic">AR</a>
+            <a href="services-en.html" class="lang-switch" title="English">EN</a>
+            
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" style="height: 60vh;">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="hero-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-on-scroll">Unsere Premium-Dienste</h1>
+            <p class="hero-subtitle animate-on-scroll">Wir bieten ein komplettes Angebot an touristischen Dienstleistungen für ein unvergessliches Erlebnis in Ägypten.</p>
+        </div>
+    </header>
+
+    <section class="section container">
+        <div class="grid-container">
+            
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-plane-arrival card-icon"></i>
+                    <h3>Flughafentransfer</h3>
+                    <p>Komfortabler Transferservice von und zu allen ägyptischen Flughäfen (Hurghada, Luxor, Kairo) in modernen Fahrzeugen.</p>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button class="btn btn-secondary" onclick="openServiceModal('Flughafentransfer', 'Empfang im Flughafen mit Namensschild, Gepäckhilfe und sichere Fahrt zu Ihrem Hotel. 24/7 verfügbar.')">Details</button>
+                        <a href="contact-de.html?service=Flughafentransfer" class="btn">Buchen</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-map-marked-alt card-icon"></i>
+                    <h3>Private Führungen</h3>
+                    <p>Wir organisieren private Touren zu historischen Stätten in Luxor, Assuan und Kairo mit professionellen Reiseleitern.</p>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button class="btn btn-secondary" onclick="openServiceModal('Private Führungen', 'Maßgeschneiderte Touren für Sie und Ihre Familie. Inklusive Transfers, Eintrittskarten (optional) und fließend deutschsprachigem Reiseleiter.')">Details</button>
+                        <a href="contact-de.html?service=Private Touren" class="btn">Buchen</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-shuttle-van card-icon"></i>
+                    <h3>Mietwagen mit Fahrer</h3>
+                    <p>Moderne Fahrzeuge (Limousine, Van, Bus) mit professionellen Fahrern für tägliche Fahrten und lange Reisen.</p>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button class="btn btn-secondary" onclick="openServiceModal('Mietwagen', 'Geschulte Fahrer, die alle Routen kennen. Saubere und voll klimatisierte Fahrzeuge. Buchung tageweise oder pro Fahrt.')">Details</button>
+                        <a href="contact-de.html?service=Mietwagen" class="btn">Buchen</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-water card-icon"></i>
+                    <h3>Nil & See Ausflüge</h3>
+                    <p>Genießen Sie Felukenfahrten auf dem Nil oder Tauch- und Schnorchelausflüge im Roten Meer.</p>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button class="btn btn-secondary" onclick="openServiceModal('Nil & See Ausflüge', 'Seeausflüge beinhalten Mittagessen, Getränke und Tauchausrüstung. Felukenfahrten bieten eine friedliche Tour bei Sonnenuntergang.')">Details</button>
+                        <a href="contact-de.html?service=See Ausflüge" class="btn">Buchen</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-ticket-alt card-icon"></i>
+                    <h3>Inlandsflüge</h3>
+                    <p>Wir helfen bei der Buchung von Inlandsflugtickets zwischen Touristenstädten zu den besten verfügbaren Preisen.</p>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button class="btn btn-secondary" onclick="openServiceModal('Inlandsflüge', 'Mehrere Optionen für Zeiten und Preise bei lokalen Fluggesellschaften. Schneller und zuverlässiger Service.')">Details</button>
+                        <a href="contact-de.html?service=Flugbuchung" class="btn">Buchen</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-hotel card-icon"></i>
+                    <h3>Hotelreservierungen</h3>
+                    <p>Empfehlungen und Buchungen für die besten Hotels und Resorts, die Ihrem Budget und Ihren Bedürfnissen entsprechen.</p>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button class="btn btn-secondary" onclick="openServiceModal('Hotelreservierungen', 'Wir arbeiten mit Top-Hotels in Hurghada und Luxor zusammen. Wir garantieren einen komfortablen Aufenthalt mit toller Aussicht.')">Details</button>
+                        <a href="contact-de.html?service=Hotelbuchung" class="btn">Buchen</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="modal-overlay" id="global-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeGlobalModal()">&times;</span>
+            <h2 id="modal-title" style="color: var(--primary-color); margin-bottom: 15px;"></h2>
+            <p id="modal-body" style="line-height: 1.8;"></p>
+            <div style="margin-top: 20px; text-align: center;">
+                <a href="contact-de.html" class="btn">Kontakt zur Buchung</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Tournista Travel</h3>
+                    <p style="color: #aaa;">Ihr vertrauenswürdiger Partner für die Erkundung der Wunder Ägyptens. Wir bieten private Touren und Transfers mit höchsten Qualitätsstandards.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1CAib9DV64/" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/tournista_travel?igsh=MXBmNHl4Y3BjaHd3dg==" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/201023106899" target="_blank" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="about-de.html">Über Uns</a></li>
+                        <li><a href="services-de.html">Dienstleistungen</a></li>
+                        <li><a href="tours-de.html">Touren</a></li>
+                        <li><a href="transfers-de.html">Transfers</a></li>
+                        <li><a href="faq-de.html">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Kontakt</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> Luxor, Ägypten</li>
+                        <li><i class="fas fa-phone"></i> +20 102 310 6899</li>
+                        <li><i class="fas fa-envelope"></i> info@tournistatravel.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 Alle Rechte vorbehalten bei Tournista Travel.</p>
+                <p>Designed & Developed by <a href="https://aaahub.online" target="_blank">AAA Hub</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

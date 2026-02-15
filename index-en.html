@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tournista Travel | Discover Egypt's Wonders</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-theme="light">
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index-en.html">
+                <img src="logo.png" alt="Tournista Logo">
+            </a>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index-en.html" class="active">Home</a></li>
+            <li><a href="services-en.html">Services</a></li>
+            <li><a href="tours-en.html">Tours</a></li>
+            <li><a href="transfers-en.html">Transfers</a></li>
+            <li><a href="about-en.html">About Us</a></li>
+            <li><a href="faq-en.html">FAQ</a></li>
+            <li><a href="contact-en.html">Contact</a></li>
+            
+            <li class="mobile-lang">
+                <a href="index.html">العربية</a> | <a href="index-de.html">Deutsch</a>
+            </li>
+        </ul>
+
+        <div class="nav-controls">
+            <a href="index.html" class="lang-switch" title="Arabic">AR</a>
+            <a href="index-de.html" class="lang-switch" title="Deutsch">DE</a>
+            
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="hero-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title animate-on-scroll">Welcome to Egypt</h1>
+            <p class="hero-subtitle animate-on-scroll">Experience the magic of history, the beauty of the Nile, and the thrill of adventure with Tournista Travel.</p>
+            <div class="hero-buttons animate-on-scroll">
+                <a href="tours-en.html" class="btn">Explore Tours</a>
+                <a href="contact-en.html" class="btn btn-secondary">Book Now</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="section container">
+        <div class="section-title animate-on-scroll">Why Choose Tournista?</div>
+        <div class="grid-container">
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-shield-alt card-icon"></i>
+                    <h3>Safety & Trust</h3>
+                    <p>We adhere to the highest safety standards in all our tours and transfers to ensure your peace of mind.</p>
+                </div>
+            </div>
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-clock card-icon"></i>
+                    <h3>Punctuality</h3>
+                    <p>We value your time. Our drivers are always on time for pickups and drop-offs, guaranteed.</p>
+                </div>
+            </div>
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-headset card-icon"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Our customer service team is available around the clock to answer your queries via WhatsApp.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: var(--bg-color);">
+        <div class="container">
+            <div class="section-title animate-on-scroll">Popular Tours</div>
+            <div class="grid-container">
+                
+                <div class="card animate-on-scroll">
+                    <img src="tour1.jpg" alt="Pyramids" class="card-image">
+                    <div class="card-content">
+                        <h3>Giza Pyramids & Museum</h3>
+                        <p>A historical journey to the Great Pyramids of Giza and the Grand Egyptian Museum with an expert guide.</p>
+                        <button class="btn btn-secondary" onclick="openServiceModal('Pyramids Tour', 'This tour includes a visit to the three Great Pyramids, the Sphinx, and the Egyptian Museum. Lunch at a premium Nile-view restaurant is included. Duration: 8 Hours. Transport: Private A/C Vehicle.')">Details</button>
+                    </div>
+                </div>
+
+                <div class="card animate-on-scroll">
+                    <img src="tour2.jpg" alt="Luxor" class="card-image">
+                    <div class="card-content">
+                        <h3>Luxor & Karnak Temples</h3>
+                        <p>Explore the ancient history of Thebes visiting Karnak Temple, Luxor Temple, and the Valley of the Kings.</p>
+                        <button class="btn btn-secondary" onclick="openServiceModal('Luxor Temples', 'Discover the greatness of the Pharaohs in a private tour covering East and West Banks. Visit Hatshepsut Temple, Valley of the Kings, Luxor, and Karnak Temples. Multi-lingual guide. Duration: Full Day.')">Details</button>
+                    </div>
+                </div>
+
+                <div class="card animate-on-scroll">
+                    <img src="tour3.jpg" alt="Nile Cruise" class="card-image">
+                    <div class="card-content">
+                        <h3>Aswan Nile Trip</h3>
+                        <p>Relax on a traditional Felucca ride in Aswan with a visit to the colorful Nubian Village.</p>
+                        <button class="btn btn-secondary" onclick="openServiceModal('Aswan Trip', 'A relaxing Nile tour visiting the Botanical Garden and the Nubian Village. Enjoy Nubian tea and breathtaking scenery. Duration: 4 Hours.')">Details</button>
+                    </div>
+                </div>
+
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="tours-en.html" class="btn">View All Tours</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section container">
+        <div class="section-title animate-on-scroll">Client Reviews</div>
+        <div class="grid-container">
+            <div class="card animate-on-scroll" style="text-align: center;">
+                <div class="card-content">
+                    <div style="color: var(--accent-color); margin-bottom: 10px;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Amazing experience! The driver was respectful, and the car was clean and comfortable. Highly recommended."</p>
+                    <h4>- Michael Smith</h4>
+                </div>
+            </div>
+            <div class="card animate-on-scroll" style="text-align: center;">
+                <div class="card-content">
+                    <div style="color: var(--accent-color); margin-bottom: 10px;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Excellent service, very fast response on WhatsApp, and the arrangements were precise."</p>
+                    <h4>- Sarah Johnson</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Tournista Travel</h3>
+                    <p style="color: #aaa;">Your trusted partner for exploring the wonders of Egypt. We provide private tours and transfers with the highest quality standards.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1CAib9DV64/" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/tournista_travel?igsh=MXBmNHl4Y3BjaHd3dg==" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/201023106899" target="_blank" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="about-en.html">About Us</a></li>
+                        <li><a href="services-en.html">Services</a></li>
+                        <li><a href="tours-en.html">Tours</a></li>
+                        <li><a href="transfers-en.html">Transfers</a></li>
+                        <li><a href="faq-en.html">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> Luxor, Egypt</li>
+                        <li><i class="fas fa-phone"></i> +20 102 310 6899</li>
+                        <li><i class="fas fa-envelope"></i> info@tournistatravel.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 All Rights Reserved to Tournista Travel.</p>
+                <p>Designed & Developed by <a href="https://aaahub.online" target="_blank">AAA Hub</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="global-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeGlobalModal()">&times;</span>
+            <h2 id="modal-title" style="color: var(--primary-color); margin-bottom: 15px;"></h2>
+            <p id="modal-body" style="line-height: 1.8;"></p>
+            <div style="margin-top: 20px; text-align: center;">
+                <a href="contact-en.html" class="btn">Book This Service</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

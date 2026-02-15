@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تورنيستا ترافيل | اكتشاف مصر يبدأ من هنا</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-theme="light">
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="logo.png" alt="Tournista Logo">
+            </a>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">الرئيسية</a></li>
+            <li><a href="services.html">خدماتنا</a></li>
+            <li><a href="tours.html">الجولات</a></li>
+            <li><a href="transfers.html">المواصلات</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="faq.html">الأسئلة الشائعة</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+            
+            <li class="mobile-lang">
+                <a href="index-en.html">English</a> | <a href="index-de.html">Deutsch</a>
+            </li>
+        </ul>
+
+        <div class="nav-controls">
+            <a href="index-en.html" class="lang-switch" title="English">EN</a>
+            <a href="index-de.html" class="lang-switch" title="Deutsch">DE</a>
+            
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="hero-video.mp4" type="video/mp4">
+            المتصفح الخاص بك لا يدعم تشغيل الفيديو.
+        </video>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title animate-on-scroll">مرحباً بكم في مصر</h1>
+            <p class="hero-subtitle animate-on-scroll">اكتشف سحر الحضارة، جمال النيل، وروعة المغامرة مع تورنيستا ترافيل.</p>
+            <div class="hero-buttons animate-on-scroll">
+                <a href="tours.html" class="btn">تصفح الرحلات</a>
+                <a href="contact.html" class="btn btn-secondary">احجز الآن</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="section container">
+        <div class="section-title animate-on-scroll">لماذا تختار تورنيستا؟</div>
+        <div class="grid-container">
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-shield-alt card-icon"></i>
+                    <h3>أمان وموثوقية</h3>
+                    <p>نلتزم بأعلى معايير الأمان في جميع رحلاتنا وتنقلاتنا لضمان راحة بالك.</p>
+                </div>
+            </div>
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-clock card-icon"></i>
+                    <h3>دقة في المواعيد</h3>
+                    <p>نقدر وقتك الثمين، لذلك نلتزم بالمواعيد بدقة متناهية في الاستقبال والتوصيل.</p>
+                </div>
+            </div>
+            <div class="card animate-on-scroll">
+                <div class="card-content">
+                    <i class="fas fa-headset card-icon"></i>
+                    <h3>دعم متواصل</h3>
+                    <p>فريق خدمة العملاء متاح على مدار الساعة للإجابة على استفساراتك عبر الواتساب.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: var(--bg-color);">
+        <div class="container">
+            <div class="section-title animate-on-scroll">أشهر الرحلات</div>
+            <div class="grid-container">
+                
+                <div class="card animate-on-scroll">
+                    <img src="tour1.jpg" alt="الأهرامات" class="card-image">
+                    <div class="card-content">
+                        <h3>جولة الأهرامات والمتحف</h3>
+                        <p>استمتع برحلة تاريخية إلى أهرامات الجيزة والمتحف المصري الكبير مع مرشد سياحي متخصص.</p>
+                        <button class="btn btn-secondary" onclick="openServiceModal('جولة الأهرامات', 'تشمل هذه الجولة زيارة الأهرامات الثلاثة، أبو الهول، والمتحف المصري. الغداء مشمول في مطعم فاخر يطل على النيل. المدة: 8 ساعات. الانتقالات: سيارة خاصة مكيفة.')">التفاصيل</button>
+                    </div>
+                </div>
+
+                <div class="card animate-on-scroll">
+                    <img src="tour2.jpg" alt="الأقصر" class="card-image">
+                    <div class="card-content">
+                        <h3>معابد الأقصر والكرنك</h3>
+                        <p>جولة في قلب التاريخ القديم لزيارة معبد الكرنك ومعبد الأقصر ووادي الملوك.</p>
+                        <button class="btn btn-secondary" onclick="openServiceModal('معابد الأقصر', 'اكتشف عظمة الفراعنة في جولة خاصة تشمل البر الشرقي والغربي. زيارة معبد حتشبسوت، وادي الملوك، ومعبدي الأقصر والكرنك. مرشد سياحي يتحدث لغتك. المدة: يوم كامل.')">التفاصيل</button>
+                    </div>
+                </div>
+
+                <div class="card animate-on-scroll">
+                    <img src="tour3.jpg" alt="رحلة بحرية" class="card-image">
+                    <div class="card-content">
+                        <h3>رحلة نيلية في أسوان</h3>
+                        <p>استرخِ في رحلة بالفلوكة في النيل بأسوان مع زيارة القرية النوبية.</p>
+                        <button class="btn btn-secondary" onclick="openServiceModal('رحلة أسوان', 'جولة مريحة في النيل لزيارة جزيرة النباتات والقرية النوبية. استمتع بالشاي النوبي والمناظر الطبيعية الخلابة. المدة: 4 ساعات.')">التفاصيل</button>
+                    </div>
+                </div>
+
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="tours.html" class="btn">عرض كل الرحلات</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section container">
+        <div class="section-title animate-on-scroll">آراء عملائنا</div>
+        <div class="grid-container">
+            <div class="card animate-on-scroll" style="text-align: center;">
+                <div class="card-content">
+                    <div style="color: var(--accent-color); margin-bottom: 10px;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"تجربة رائعة جداً! السائق كان محترماً والسيارة نظيفة ومريحة. أنصح بهم بشدة."</p>
+                    <h4>- محمد علي</h4>
+                </div>
+            </div>
+            <div class="card animate-on-scroll" style="text-align: center;">
+                <div class="card-content">
+                    <div style="color: var(--accent-color); margin-bottom: 10px;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"خدمة ممتازة، الرد سريع جداً على الواتساب والترتيبات كانت دقيقة."</p>
+                    <h4>- سارة أحمد</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>تورنيستا ترافيل</h3>
+                    <p style="color: #aaa;">شريكك الموثوق لاستكشاف روائع مصر. نقدم خدمات نقل سياحي ورحلات خاصة بأعلى معايير الجودة.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1CAib9DV64/" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/tournista_travel?igsh=MXBmNHl4Y3BjaHd3dg==" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/201023106899" target="_blank" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="services.html">خدماتنا</a></li>
+                        <li><a href="tours.html">الجولات السياحية</a></li>
+                        <li><a href="transfers.html">أسطول السيارات</a></li>
+                        <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>تواصل معنا</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> الأقصر، مصر</li>
+                        <li><i class="fas fa-phone"></i> 01023106899</li>
+                        <li><i class="fas fa-envelope"></i> info@tournistatravel.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 جميع الحقوق محفوظة لـ تورنيستا ترافيل.</p>
+                <p>تصميم وتطوير <a href="https://aaahub.online" target="_blank">AAA Hub</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="global-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeGlobalModal()">&times;</span>
+            <h2 id="modal-title" style="color: var(--primary-color); margin-bottom: 15px;"></h2>
+            <p id="modal-body" style="line-height: 1.8;"></p>
+            <div style="margin-top: 20px; text-align: center;">
+                <a href="contact.html" class="btn">احجز هذه الخدمة</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

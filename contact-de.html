@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Tournista Travel</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-theme="light">
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index-de.html">
+                <img src="logo.png" alt="Tournista Logo">
+            </a>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index-de.html">Startseite</a></li>
+            <li><a href="services-de.html">Dienstleistungen</a></li>
+            <li><a href="tours-de.html">Touren</a></li>
+            <li><a href="transfers-de.html">Transfers</a></li>
+            <li><a href="about-de.html">Über Uns</a></li>
+            <li><a href="faq-de.html">FAQ</a></li>
+            <li><a href="contact-de.html" class="active">Kontakt</a></li>
+            
+            <li class="mobile-lang">
+                <a href="contact.html">العربية</a> | <a href="contact-en.html">English</a>
+            </li>
+        </ul>
+
+        <div class="nav-controls">
+            <a href="contact.html" class="lang-switch" title="Arabic">AR</a>
+            <a href="contact-en.html" class="lang-switch" title="English">EN</a>
+            
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" style="height: 40vh;">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="hero-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-on-scroll">Kontaktieren Sie uns</h1>
+            <p class="hero-subtitle animate-on-scroll">Wir sind hier, um Ihre Fragen zu beantworten.</p>
+        </div>
+    </header>
+
+    <section class="section container">
+        <div class="grid-container" style="grid-template-columns: 1fr 1.5fr; gap: 40px; align-items: start;">
+            
+            <div class="animate-on-scroll">
+                <h2 style="color: var(--primary-color); margin-bottom: 20px;">Kontaktinformationen</h2>
+                <p style="margin-bottom: 30px;">Zögern Sie nicht, uns zu kontaktieren. Unser Team hilft Ihnen gerne weiter.</p>
+                
+                <div style="margin-bottom: 20px; display: flex; align-items: center; gap: 15px;">
+                    <i class="fas fa-phone-alt" style="color: var(--accent-color); font-size: 1.5rem;"></i>
+                    <div>
+                        <h4 style="margin: 0;">Telefon / WhatsApp</h4>
+                        <p style="margin: 0; direction: ltr;">+20 102 310 6899</p>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 20px; display: flex; align-items: center; gap: 15px;">
+                    <i class="fas fa-envelope" style="color: var(--accent-color); font-size: 1.5rem;"></i>
+                    <div>
+                        <h4 style="margin: 0;">E-Mail</h4>
+                        <p style="margin: 0;">info@tournistatravel.com</p>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 30px; display: flex; align-items: center; gap: 15px;">
+                    <i class="fas fa-map-marker-alt" style="color: var(--accent-color); font-size: 1.5rem;"></i>
+                    <div>
+                        <h4 style="margin: 0;">Standort</h4>
+                        <p style="margin: 0;">Luxor, Ägypten</p>
+                    </div>
+                </div>
+
+                <h3>Folgen Sie uns</h3>
+                <div class="social-icons" style="justify-content: start; margin-bottom: 30px;">
+                    <a href="https://www.facebook.com/share/1CAib9DV64/" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/tournista_travel?igsh=MXBmNHl4Y3BjaHd3dg==" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+                
+                <div style="text-align: center; background: var(--card-bg); padding: 30px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <img src="logo.png" alt="Tournista Logo" style="max-width: 180px; height: auto; margin-bottom: 10px;">
+                    <p style="font-weight: bold; color: var(--primary-color);">Tournista Travel</p>
+                </div>
+            </div>
+
+            <div class="form-container animate-on-scroll">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="form-name">Vollständiger Name</label>
+                        <input type="text" id="form-name" class="form-control" placeholder="Ihr Name" required>
+                    </div>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label for="form-age">Alter</label>
+                            <input type="number" id="form-age" class="form-control" placeholder="Alter" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-service">Gewünschter Dienst</label>
+                            <select id="form-service" class="form-control">
+                                <option value="Allgemeine Anfrage">Allgemeine Anfrage</option>
+                                <option value="Geführte Tour">Geführte Tour</option>
+                                <option value="Transfer">Transfer-Service</option>
+                                <option value="Heißluftballon">Heißluftballon</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="form-details">Zusätzliche Details</label>
+                        <textarea id="form-details" class="form-control" placeholder="Haben Sie spezielle Wünsche?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%;">Per WhatsApp senden <i class="fab fa-whatsapp"></i></button>
+                    <p style="font-size: 0.8rem; margin-top: 15px; text-align: center; color: #777;">Klicken öffnet WhatsApp zur Bestätigung Ihrer Anfrage.</p>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="animate-on-scroll">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115132.8610724213!2d32.6106689!3d25.6872431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x144915cf6f3f0e0d%3A0x673c4f699f8f9024!2sLuxor%2C%20Luxor%20Governorate%2C%20Egypt!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" 
+            width="100%" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Tournista Travel</h3>
+                    <p style="color: #aaa;">Ihr Partner für Ägypten-Reisen mit Komfort und Qualität.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="about-de.html">Über Uns</a></li>
+                        <li><a href="services-de.html">Dienstleistungen</a></li>
+                        <li><a href="tours-de.html">Touren</a></li>
+                        <li><a href="transfers-de.html">Transfers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Kontakt</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone"></i> +20 102 310 6899</li>
+                        <li><i class="fas fa-envelope"></i> info@tournistatravel.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2026 Alle Rechte vorbehalten - Tournista Travel.</p>
+                <p>Designed von <a href="https://aaahub.online" target="_blank">AAA Hub</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
